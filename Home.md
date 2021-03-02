@@ -12,11 +12,11 @@ Initially user lands on the first page which has names of the all the users whic
 **2.1) Creating the Docker image**
 * Create a Dockerfile in your project repository and add following set of code
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/19.png)
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/19.PNG)
 
 * Also create Docker-compose.yml file and add following set of code in it
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/20.png)
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/20.PNG)
 
 * Login to the docker and Build the image by using following lines of commands in the terminal(while logging in enter docker hub Username and Password).
     **docker login**
