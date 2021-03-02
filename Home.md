@@ -57,5 +57,15 @@ services:
 * Login to amazon AWS account 
 * Open EC2 
 * Create a new instance by clicking on “Launch instance”
-* Select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type – ami 03d315ad33b9d49c4  (64-bit x86) / ami-06866e21db8917d18 (64-bit Arm) 
+* Select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type – ami 03d315ad33b9d49c4  (64-bit x86) / ami-06866e21db8917d18 (64-bit Arm) ![]
+* Select t2.micro as instance type
+* Next configure instance, add storage, add tags(if needed, else leave them as default)
+* Configure security group.  
+* Create a new key and download it and launch the instance.  
+* New instance is created  
+* Open PuTTYGen and load the private key which is downloaded while creating an instance
+* In putty  under SSH -> Auth section add the private key for authentication 
+* Login to PuTTY session using public IPv4 address(this will be available in amacon E2C console 
+  
+
 
