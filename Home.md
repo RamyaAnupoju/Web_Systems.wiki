@@ -1,7 +1,7 @@
  # Project R_AWS - PhotoSite in Ruby on Rails deploying to AWS.
 ## 1)	Objective
-The main purpose of the project is to create a photo sharing web application using Ruby on Rails by making use of SQLite database to store photos and deploy the application into AWS EC2.### 
-**Introduction**
+The main purpose of the project is to create a photo sharing web application using Ruby on Rails by making use of SQLite database to store photos and deploy the application into AWS EC2.
+### **Introduction**
 Through this project a photosite application is developed using Ruby on Rails(RoR) and SQLite Database. The application has 2 UI pages. 
 1)	First page has a USER’s first name and last name
 URI : user/index
