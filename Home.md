@@ -1,4 +1,4 @@
- # Project R_AWS - PhotoSite in Ruby on Rails deploying to AWS.
+# Project R_AWS - PhotoSite in Ruby on Rails deploying to AWS.
 ## 1)	Objective
 The main purpose of the project is to create a photo-sharing web application using Ruby on Rails by making use of SQLite database to store photos and deploy the application into AWS EC2.
 ### **Introduction**
@@ -92,7 +92,7 @@ Image 3
 
 ## 4)   Youtube Video
 
-
+  [PhotoSite Application demonstration video](https://youtu.be/RkYRUSiV_dE) 
 
 
 ## 5. What happens when an instance stops running? What shall I do?
