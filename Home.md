@@ -11,39 +11,12 @@ Initially user lands on the first page which has names of the all the users whic
 ## 2)Demonstration of Application
 **2.1) Creating the Docker image**
 * Create a Dockerfile in your project repository and add following set of code
-FROM ruby:3.0.0
-MAINTAINER ranupoju@horizon.csueastbay.edu
 
-#RUN apt-get update && apt-get install -y nodejs build-essential
-
-RUN mkdir -p /app
-
-#COPY .  /CS651Photosite
-COPY Gemfile Gemfile.lock ./
-#WORKDIR /CS651Photosite
-RUN bundle install
-
-COPY . ./
-EXPOSE 3000
-CMD rails server -e development -p 3000 -b 0.0.0.0
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/19.png)
 
 * Also create Docker-compose.yml file and add following set of code in it
-version : '2'
-services:
-  db:
-    image: nouchka/sqlite3:latest
-    stdin_open: true
-    tty: true
-    volumes:
-      - ./db/:/root/db/
-  web:
-    container_name: app
-    build: .
-    command: rails server -p 3000 -b '0.0.0.0'
-    volumes:
-      - ./db/:/root/db/
-    ports:
-      - "3000:3000"
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/20.png)
 
 * Login to the docker and Build the image by using following lines of commands in the terminal(while logging in enter docker hub Username and Password).
     **docker login**
