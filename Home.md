@@ -75,7 +75,31 @@ Initially, the user lands on the first page which has the names of all users whi
  **“sudo docker run -p 3000:3000 –t ramyaanupoju/photosite651:1.0” **
 The application will run Now.
 
-**2.4) UI Pages**
+**2.4) Uploading Images to S3**
+
+* Login to AWS console and navigate to **S3**
+* Create the bucket by clicking on **create bucket**
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/21.PNG)
+
+* Give bucket name, and uncheck Block all public access checkbox
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/22.PNG)
+
+* Upload the images by clicking on UPLOAD button
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/23.PNG)
+
+* To make all images public select all images and navigate to Actions -> Make public 
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/25.PNG)
+
+* Now we can access the photo by using below highlighted URL
+
+![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/24.PNG)
+
+
+**2.5) UI Pages**
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/10.png)
 
@@ -86,6 +110,8 @@ Image 2: Photos of Barack Obama and the comments for the photos are displayed
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/12.png)
 Image 3
+
+
 
 ## 3)	Discussion on anything that is not working
 **Application is running as per the requirement.**
