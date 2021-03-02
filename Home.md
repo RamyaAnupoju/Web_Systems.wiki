@@ -78,6 +78,7 @@ The application will run Now.
 **2.4) UI Pages**
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/10.png)
+
 Image 1: User names are displayed
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/11.png)
