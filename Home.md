@@ -1,6 +1,11 @@
 # Project R_AWS - PhotoSite in Ruby on Rails deploying to AWS.
 ## 1)	Objective
 The main purpose of the project is to create a photo-sharing web application using Ruby on Rails by making use of SQLite database to store photos and deploy the application into AWS EC2.
+
+# Youtube Video
+
+# [PhotoSite Application demonstration video](https://youtu.be/RkYRUSiV_dE) 
+
 ### **Introduction**
 Through this project, a photosite application is developed using Ruby on Rails(RoR) and SQLite Database. The application has 2 UI pages. 
 1)	First page has a USER’s first name and last name
@@ -116,12 +121,9 @@ Image 3
 ## 3)	Discussion on anything that is not working
 **Application is running as per the requirement.**
 
-## 4)   Youtube Video
-
-  [PhotoSite Application demonstration video](https://youtu.be/RkYRUSiV_dE) 
 
 
-## 5. What happens when an instance stops running? What shall I do?
+## 4) What happens when an instance stops running? What shall I do?
 
 While running if an instance stops, the user will lose the working environment and all the data in that and the user needs to re-do the setup. To avoid this loss we can create an AMI on our own
 Follow the following steps to create AMI
@@ -137,14 +139,14 @@ Follow the following steps to create AMI
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/15.png)
  
-IT may take few minutes to create an image
+IT may take a few minutes to create an image
 * Once the image is available click on Launch
 
 ![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/16.png)
  
 * After launching an image create an instance as explained in step 2.2. Later, if you try to login, you can run the docker container for your application without setting it up again.
 
-## 6. What happens when you reboot an instance? What can be done?
+## 5. What happens when you reboot an instance? What can be done?
 When an instance is rebooted, The IP address changes. Thereafter application can be accessed using the new IPv4.
 The way to access the web app without changing the IP address is to Use Elastic IP 
 Allocating and Associating Elastic IP
